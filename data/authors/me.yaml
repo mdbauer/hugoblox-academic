@@ -2,115 +2,82 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
-  pronouns: he/him
-postnominals:
-  - PhD
-  - MIEEE
-status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+  display: Michael D. Bauer
+  given: Michael
+  family: Bauer
+
+role: Vice President, Financial Research
+
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  I am a research economist at the [Federal Reserve Bank of San Francisco](https://www.frbsf.org/), where I serve as Vice President in Financial Research and Director of the [Center for Monetary Research](https://www.frbsf.org/about-us/economic-research/center-for-monetary-research/). I am also a Lecturer at [UC Berkeley, Haas School of Business](https://haas.berkeley.edu/).
+
+  My research areas are monetary economics, macro-finance, and climate finance. I study the role of financial markets for the macroeconomy, monetary policy, and the green transition. I am particularly interested in understanding the effects of monetary policy on the yield curve and asset prices, and in issues in climate economics and climate finance.
+
+  I am an Associate Editor at the [Journal of Monetary Economics](https://www.sciencedirect.com/journal/journal-of-monetary-economics), the [Journal of Financial Econometrics](https://academic.oup.com/jfec), and the [Journal of Business & Economic Statistics](https://www.tandfonline.com/journals/ubes20), and a Research Fellow at [CEPR](https://cepr.org/), [CESifo](https://www.cesifo.org/en), [IMFS](https://www.imfs-frankfurt.de/en.html), and the [University of Hamburg](https://www.uni-hamburg.de/en.html).
+
+  [Fed Website](https://www.frbsf.org/economic-research/economists/michael-bauer/) | [Google Scholar](https://scholar.google.com/citations?user=axcAtmoAAAAJ) | [RePEc](https://ideas.repec.org/f/pba824.html) | [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1037079)
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: Federal Reserve Bank of San Francisco
+    url: https://www.frbsf.org/
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
+    url: mailto:michael.bauer@sf.frb.org
     label: E-mail Me
   - icon: brands/x
-    url: https://x.com/example
+    url: https://x.com/michaelbauer_hh
   - icon: brands/github
-    url: https://github.com/example
+    url: https://github.com/mdbauer
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    url: https://www.linkedin.com/in/michael-bauer-92b114/
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://scholar.google.com/citations?user=axcAtmoAAAAJ
 
-interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+interests: []
 
-education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
-    summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+education: []
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
-    summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
-    summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
-
-skills:
-  - name: Technical Skills
-    items:
-      - label: Python
-        level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
-    items:
-      - label: Academic Writing
-        level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
-
-languages:
-  - name: English
-    level: 5
-    label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
+  - role: Vice President, Financial Research
+    org: Federal Reserve Bank of San Francisco
+    start: 2026-04-01
+  - role: Director, Center for Monetary Research
+    org: Federal Reserve Bank of San Francisco
+    start: 2025-02-01
+  - role: Senior Research Advisor
+    org: Federal Reserve Bank of San Francisco
+    start: 2023-07-01
+    end: 2026-04-01
+  - role: Lecturer
+    org: UC Berkeley, Haas School of Business
+    start: 2018-01-01
+  - role: Heisenberg Professor of Economics
+    org: University of Hamburg
+    start: 2020-02-01
+    end: 2023-06-30
+  - role: Research Advisor
+    org: Federal Reserve Bank of San Francisco
+    start: 2017-01-01
+    end: 2020-01-01
+  - role: Senior Economist
+    org: Federal Reserve Bank of San Francisco
+    start: 2015-05-01
+    end: 2016-12-31
+  - role: Economist
+    org: Federal Reserve Bank of San Francisco
+    start: 2010-08-01
+    end: 2015-05-01
 
 awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
-    icon: hero/trophy
+  - title: Excellence in Reviewing Award
+    awarder: "American Economic Review and AEJ: Macroeconomics"
+    date: "2025-01-01"
+  - title: "Research Grant: The Pricing of Climate Risks in Financial Markets"
+    awarder: Deutsche Forschungsgemeinschaft (DFG)
+    date: "2022-01-01"
+    summary: "DFG project no. 509502478, with Ole Wilms (2022-2025)"
+  - title: Heisenberg Professorship
+    awarder: Deutsche Forschungsgemeinschaft (DFG)
+    date: "2020-01-01"
+    summary: "DFG project no. 425909451 (2020-2023)"

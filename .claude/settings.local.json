@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm dev *)",
+      "Bash(sort -k2)",
+      "Bash(hugo server *)",
+      "Bash(hugo)"
+    ]
+  }
+}

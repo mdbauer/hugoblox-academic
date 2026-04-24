@@ -1,0 +1,94 @@
+.max-w-prose {
+  max-width: 900px;
+}
+
+.max-w-3xl {
+  max-width: 900px;
+}
+
+:root {
+  --hb-spacing-section: 1.5rem;
+}
+
+.hbb-section {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+.blox-resume-biography-3 {
+  padding-bottom: 0 !important;
+}
+
+.resume-biography {
+  padding-top: 2rem !important;
+  padding-bottom: 2rem !important;
+}
+
+.view-citation {
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+.view-citation a.underline {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--color-primary-600);
+}
+
+.view-citation a.underline:hover {
+  color: var(--color-primary-800);
+}
+
+.blox-collection .mt-16 {
+  margin-top: 1rem;
+}
+
+.blox-collection .sm\:mt-20 {
+  margin-top: 1rem;
+}
+
+.wip-section .prose {
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+.nav-link.active {
+  color: var(--color-primary-600);
+}
+
+.dark .nav-link.active {
+  color: var(--color-primary-400);
+}
+
+.blox-markdown .prose a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--color-primary-600);
+}
+
+.blox-markdown .prose a:hover {
+  color: var(--color-primary-800);
+}
+
+.blox-markdown .mb-6 {
+  margin-bottom: 0.5rem;
+}
+
+
+.blox-resume-biography-3 .mb-8 {
+  margin-bottom: 0.25rem;
+}
+
+.blox-resume-biography-3 .bio-text a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--color-primary-600);
+}
+
+.blox-resume-biography-3 .bio-text a:hover {
+  color: var(--color-primary-800);
+}
+
+.blox-resume-biography-3 h1.font-black {
+  font-weight: 700;
+}
